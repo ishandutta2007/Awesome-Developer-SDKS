@@ -1,46 +1,41 @@
-# Awesome-Developer-SDKS
+<p align="center">
+  <img src="assets/banner.svg" alt="Awesome Developer SDKs — Curated Cloud, AI, and Open-Source SDKs" width="100%" />
+</p>
 
-## Top Developer SDKs Ecosystem
+<p align="center">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Developer-SDKS/pulls"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square" alt="PRs Welcome" /></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
 
+# 🚀 Awesome Developer SDKs
 
-
-**Curated List of SaaS/Cloud Platform SDKs & Open-Source GitHub Projects**  
-
-*Focused on Cloud & AI SDKs, Typed API Clients, SDK Code Generators, OpenTelemetry Instrumentation & Cross-Platform Development Toolkits*  
-
-**Last updated: December 2026**
-
-
+> **Curated List of SaaS/Cloud Platform SDKs & Open-Source GitHub Projects**  
+> *Focused on Cloud & AI SDKs, Typed API Clients, SDK Code Generators, OpenTelemetry Instrumentation & Cross-Platform Development Toolkits*  
+> **Last updated: December 2026**
 
 This repository tracks notable **SaaS/cloud platform SDKs** and **open-source projects** for **Developer SDKs**. These Software Development Kits and SDK-generation frameworks provide idiomatic, strongly typed client libraries, automated retries and pagination, authentication/token refreshing, streaming responses, and OpenAPI/Protobuf code generation across TypeScript, Python, Go, Rust, Java, C#, and mobile runtimes.
 
+**Examples** include Google Cloud SDK, Firebase SDK, AWS SDK, OpenAI SDK, Palantir Ontology SDK (OSDK), Databricks SDK, Stripe SDK, Snowflake SDK, Twilio SDK, and Supabase SDK.
 
-
-**Examples** include Palantir Software Development Kits (SDKs), Stripe SDK, Twilio SDK, AWS SDK, Google Cloud SDK, Firebase SDK, Supabase SDK, Databricks SDK, Snowflake SDK, and OpenAI SDK (the category leaders). 
-
-
-
-**Open-source emphasis**: This section is heavily expanded with every major active project for open-source AI/LLM client SDKs, BaaS & database SDKs, OpenAPI/gRPC multi-language SDK generators, OpenTelemetry instrumentation SDKs, and type-safe RPC toolkits — ideal for full-stack developers, platform engineers, SDK authors, and API architects.
-
-
+**Open-source emphasis**: Heavily expanded with major active projects for open-source AI/LLM client SDKs, BaaS & database SDKs, OpenAPI/gRPC multi-language SDK generators, OpenTelemetry instrumentation SDKs, and type-safe RPC toolkits — ideal for full-stack developers, platform engineers, SDK authors, and API architects.
 
 Contributions welcome! Open a PR to add/update entries. Keep descriptions factual and link to official sites.
 
+## 📑 Table of Contents
 
+- [📊 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
+- [☁️ SaaS/Hosted Platforms](#️-saashosted-platforms)
+- [🛠️ Open-Source GitHub Projects](#️-open-source-github-projects)
+- [⭐ Star History](#-star-history)
+- [💖 Support](#-support)
 
-## Table of Contents
+## 📊 Sector Overview & Market Dynamics
 
-- [SaaS/Hosted Platforms](#saashosted-platforms)
+The global Developer SDK, Cloud API, and API Management ecosystem is estimated at **$15B–$25B+ in annual software and tooling spend** (part of the broader $100B+ cloud developer tools and API economy), growing rapidly alongside AI/LLM orchestration and multi-cloud adoption. The market is **moderately concentrated at the infrastructure layer**—dominated by hyperscalers (Google Cloud, AWS) and category leaders (Stripe, OpenAI, Databricks)—while remaining **healthy and fragmented in specialized developer tooling** such as BaaS, observability, and SDK code generation.
 
-- [Open-Source GitHub Projects](#open-source-github-projects)
-
-- [How to Contribute](#how-to-contribute)
-
-- [Disclaimer](#disclaimer)
-
-
-
-## SaaS/Hosted Platforms
+## ☁️ SaaS/Hosted Platforms
 
 | Platform / SDK | Description | Pricing (Starting Tier) | Free Tier / Trial Limits | Company Size (Valuation / Revenue) |
 | :--- | :--- | :--- | :--- | :--- |
@@ -55,134 +50,98 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 | **[Twilio Helper Libraries & SDKs](https://twilio.com)** | Official server-side and client-side SDKs (Voice, Video, Conversations, Verify) simplifying programmable communications, real-time WebRTC media, and webhook validation. | Pay-as-you-go: **$1.15/mo** US local number, **$0.0083/SMS**, **$0.014/min** outbound voice | **30-day free trial** with **100 SMS, 100 WhatsApp msgs, 75 voice mins, 3,000 emails, 10,000 video mins** | Market Cap: **~$25B–$31B** (FY25 Rev: $5.07B) |
 | **[Supabase Client SDKs (`supabase-js`, Python, Flutter, Swift)](https://supabase.com)** | Isomorphic developer SDKs wrapping PostgREST, GoTrue authentication, Realtime WebSockets, Storage, and Edge Functions with end-to-end TypeScript database schema type generation. | **Pro Tier**: **$25/month** per project (8 GB DB, 100K MAUs, 100 GB storage, 250 GB egress) | **Free Tier (Free Forever)**: 2 projects, 500 MB DB, 50K MAUs, 1 GB storage, 5 GB egress, 500K Edge Function invocations/mo (pauses after 1 wk inactivity) | Valuation: **$10.5B** (2026 ARR: ~$170M–$251M) |
 
-## Open-Source GitHub Projects
+## 🛠️ Open-Source GitHub Projects
 
+Sorted by GitHub star count (descending):
 
+- **[LangChain (`langchain-ai/langchain`)](https://github.com/langchain-ai/langchain)** [![GitHub Stars](https://img.shields.io/github/stars/langchain-ai/langchain?style=social&color=white)](https://github.com/langchain-ai/langchain/stargazers)  
+  Extensible open-source AI orchestration SDK in Python and TypeScript providing standardized interfaces for vector stores, tool calling, embeddings, and retrieval pipelines.
 
-- **[Vercel AI SDK (`vercel/ai`)](https://github.com)**  
-
-  Leading open-source TypeScript toolkit for building AI-powered applications and streaming UIs with a unified provider-agnostic interface across OpenAI, Anthropic, Google, Ollama, and vLLM.
-
-
-
-- **[LiteLLM](https://github.com)**  
-
+- **[LiteLLM (`BerriAI/litellm`)](https://github.com/BerriAI/litellm)** [![GitHub Stars](https://img.shields.io/github/stars/BerriAI/litellm?style=social&color=white)](https://github.com/BerriAI/litellm/stargazers)  
   Open-source Python SDK and proxy gateway allowing developers to call 100+ LLM APIs (OpenAI, Bedrock, Vertex AI, Anthropic, Ollama) using the standard OpenAI SDK format with unified fallbacks and cost tracking.
 
+- **[Prisma Client (`prisma/prisma`)](https://github.com/prisma/prisma)** [![GitHub Stars](https://img.shields.io/github/stars/prisma/prisma?style=social&color=white)](https://github.com/prisma/prisma/stargazers)  
+  Type-safe open-source TypeScript database SDK and ORM offering zero-overhead query generation, relational queries, and schema migrations.
 
+- **[gRPC (`grpc/grpc`)](https://github.com/grpc/grpc)** [![GitHub Stars](https://img.shields.io/github/stars/grpc/grpc?style=social&color=white)](https://github.com/grpc/grpc/stargazers)  
+  High-performance, open-source universal RPC framework and multi-language SDK generator powered by HTTP/2 and Protocol Buffers.
 
-- **[OpenAI Python & Node SDKs (Open-Source Clients)](https://github.com)**  
-
-  Open-source official client libraries generated via Stainless, widely adopted as the de-facto standard SDK interface across local and self-hosted LLM servers.
-
-
-
-- **[Supabase JS (`supabase/supabase-js`)](https://github.com)**  
-
-  Open-source isomorphic TypeScript client library providing fluent query builders, auth management, storage uploads, and real-time database subscriptions.
-
-
-
-- **[Appwrite SDKs (`appwrite/sdk-for-web` & Multi-Language SDKs)](https://github.com)**  
-
-  Open-source client and server SDK suite across Web, Flutter, Apple, Android, Node.js, Python, Go, and Rust for interacting with self-hosted Appwrite backends.
-
-
-
-- **[PocketBase JS & Dart SDKs](https://github.com)**  
-
-  Lightweight, zero-dependency open-source client SDKs for PocketBase supporting real-time SSE record subscriptions, OAuth2 flows, and file uploads.
-
-
-
-- **[OpenAPI Generator](https://github.com)**  
-
-  Flagship open-source code generation engine that automatically generates strongly typed API client SDKs, server stubs, and documentation in 50+ languages from OpenAPI v2/v3 specs.
-
-
-
-- **[Kiota (Microsoft)](https://github.com)**  
-
-  Modern open-source command-line SDK generator built by Microsoft that produces lightweight, strongly typed, fluent API clients from OpenAPI descriptions without heavy runtime bloat.
-
-
-
-- **[Orval](https://github.com)**  
-
-  Popular open-source TypeScript SDK generator transforming OpenAPI specifications into type-safe Fetch/Axios clients, React Query / TanStack Query hooks, and Zod validation schemas.
-
-
-
-- **[Hey API (`@hey-api/openapi-ts`)](https://github.com)**  
-
-  Fast, modern open-source OpenAPI-to-TypeScript SDK generator producing zero-dependency Fetch clients, TypeScript interfaces, and data transformers.
-
-
-
-- **[ConnectRPC / Buf (`connectrpc/connect-es` & `connect-go`)](https://github.com)**  
-
-  Modern, browser- and gRPC-compatible open-source RPC framework generating clean, idiomatic TypeScript, Go, Swift, and Kotlin SDKs directly from Protocol Buffers.
-
-
-
-- **[tRPC](https://github.com)**  
-
+- **[tRPC (`trpc/trpc`)](https://github.com/trpc/trpc)** [![GitHub Stars](https://img.shields.io/github/stars/trpc/trpc?style=social&color=white)](https://github.com/trpc/trpc/stargazers)  
   End-to-end typesafe API and client SDK toolkit for TypeScript full-stack applications enabling instant client autocompletion and inference without code generation steps.
 
+- **[OpenAI Python SDK (`openai/openai-python`)](https://github.com/openai/openai-python)** [![GitHub Stars](https://img.shields.io/github/stars/openai/openai-python?style=social&color=white)](https://github.com/openai/openai-python/stargazers)  
+  Open-source official Python client library generated via Stainless, widely adopted as the de-facto standard SDK interface across local and self-hosted LLM servers.
 
+- **[Vercel AI SDK (`vercel/ai`)](https://github.com/vercel/ai)** [![GitHub Stars](https://img.shields.io/github/stars/vercel/ai?style=social&color=white)](https://github.com/vercel/ai/stargazers)  
+  Leading open-source TypeScript toolkit for building AI-powered applications and streaming UIs with a unified provider-agnostic interface across OpenAI, Anthropic, Google, Ollama, and vLLM.
 
-- **[OpenTelemetry SDKs (`open-telemetry/opentelemetry-js` & Multi-Language)](https://github.com)**  
+- **[OpenAPI Generator (`OpenAPITools/openapi-generator`)](https://github.com/OpenAPITools/openapi-generator)** [![GitHub Stars](https://img.shields.io/github/stars/OpenAPITools/openapi-generator?style=social&color=white)](https://github.com/OpenAPITools/openapi-generator/stargazers)  
+  Flagship open-source code generation engine that automatically generates strongly typed API client SDKs, server stubs, and documentation in 50+ languages from OpenAPI v2/v3 specs.
 
-  CNCF vendor-neutral open-source instrumentation SDKs for capturing and exporting distributed traces, metrics, and logs across microservices and cloud platforms.
+- **[ky (`sindresorhus/ky`)](https://github.com/sindresorhus/ky)** [![GitHub Stars](https://img.shields.io/github/stars/sindresorhus/ky?style=social&color=white)](https://github.com/sindresorhus/ky/stargazers)  
+  Tiny, elegant open-source HTTP client based on the browser/Node Fetch API featuring automatic retries, timeouts, and JSON hooks—frequently used as the core transport for custom JS SDKs.
 
+- **[Google APIs Node.js Client (`googleapis/google-api-nodejs-client`)](https://github.com/googleapis/google-api-nodejs-client)** [![GitHub Stars](https://img.shields.io/github/stars/googleapis/google-api-nodejs-client?style=social&color=white)](https://github.com/googleapis/google-api-nodejs-client/stargazers)  
+  Official open-source Google APIs client library for Node.js supporting OAuth 2.0, service accounts, and Discovery-based typed endpoints.
 
+- **[Sentry JavaScript SDK (`getsentry/sentry-javascript`)](https://github.com/getsentry/sentry-javascript)** [![GitHub Stars](https://img.shields.io/github/stars/getsentry/sentry-javascript?style=social&color=white)](https://github.com/getsentry/sentry-javascript/stargazers)  
+  Open-source error monitoring, performance profiling, and session replay SDKs supporting React, Next.js, Node.js, and browser runtimes.
 
-- **[Sentry SDKs (`getsentry/sentry-javascript` & Multi-Language)](https://github.com)**  
+- **[Octokit (`octokit/octokit.js`)](https://github.com/octokit/octokit.js)** [![GitHub Stars](https://img.shields.io/github/stars/octokit/octokit.js?style=social&color=white)](https://github.com/octokit/octokit.js/stargazers)  
+  Official open-source GitHub REST and GraphQL SDK suite for building GitHub Apps, Actions, and automation bots.
 
-  Open-source error monitoring, performance profiling, and session replay SDKs supporting React, Next.js, Python, Go, Rust, iOS, and Android.
+- **[Orval (`orval-labs/orval`)](https://github.com/orval-labs/orval)** [![GitHub Stars](https://img.shields.io/github/stars/orval-labs/orval?style=social&color=white)](https://github.com/orval-labs/orval/stargazers)  
+  Popular open-source TypeScript SDK generator transforming OpenAPI specifications into type-safe Fetch/Axios clients, React Query / TanStack Query hooks, and Zod validation schemas.
 
+- **[Hey API (`hey-api/openapi-ts`)](https://github.com/hey-api/openapi-ts)** [![GitHub Stars](https://img.shields.io/github/stars/hey-api/openapi-ts?style=social&color=white)](https://github.com/hey-api/openapi-ts/stargazers)  
+  Fast, modern open-source OpenAPI-to-TypeScript SDK generator producing zero-dependency Fetch clients, TypeScript interfaces, and data transformers.
 
+- **[Supabase JS (`supabase/supabase-js`)](https://github.com/supabase/supabase-js)** [![GitHub Stars](https://img.shields.io/github/stars/supabase/supabase-js?style=social&color=white)](https://github.com/supabase/supabase-js/stargazers)  
+  Open-source isomorphic TypeScript client library providing fluent query builders, auth management, storage uploads, and real-time database subscriptions.
 
-- **[PostHog SDKs (`posthog/posthog-js` & Server SDKs)](https://github.com)**  
+- **[Anthropic Python SDK (`anthropics/anthropic-sdk-python`)](https://github.com/anthropics/anthropic-sdk-python)** [![GitHub Stars](https://img.shields.io/github/stars/anthropics/anthropic-sdk-python?style=social&color=white)](https://github.com/anthropics/anthropic-sdk-python/stargazers)  
+  Official open-source Python SDK for the Anthropic Claude API featuring streaming, tool use, and typed request/response models.
 
-  Open-source product analytics, feature flag evaluation, A/B testing, and session recording SDKs for self-hosted and cloud product engineering stacks.
+- **[Kiota (`microsoft/kiota`)](https://github.com/microsoft/kiota)** [![GitHub Stars](https://img.shields.io/github/stars/microsoft/kiota?style=social&color=white)](https://github.com/microsoft/kiota/stargazers)  
+  Modern open-source command-line SDK generator built by Microsoft that produces lightweight, strongly typed, fluent API clients from OpenAPI descriptions without heavy runtime bloat.
 
+- **[AWS SDK for Go v2 (`aws/aws-sdk-go-v2`)](https://github.com/aws/aws-sdk-go-v2)** [![GitHub Stars](https://img.shields.io/github/stars/aws/aws-sdk-go-v2?style=social&color=white)](https://github.com/aws/aws-sdk-go-v2/stargazers)  
+  High-performance, modular open-source Go cloud SDK engineered with minimal memory allocations, pluggable HTTP transports, and full compatibility with LocalStack and MinIO.
 
+- **[AWS SDK for JavaScript v3 (`aws/aws-sdk-js-v3`)](https://github.com/aws/aws-sdk-js-v3)** [![GitHub Stars](https://img.shields.io/github/stars/aws/aws-sdk-js-v3?style=social&color=white)](https://github.com/aws/aws-sdk-js-v3/stargazers)  
+  Modularized, TypeScript-first official AWS SDK for Node.js, browsers, and React Native with tree-shakeable service packages.
 
-- **[OpenFeature SDKs](https://github.com)**  
+- **[OpenTelemetry JS (`open-telemetry/opentelemetry-js`)](https://github.com/open-telemetry/opentelemetry-js)** [![GitHub Stars](https://img.shields.io/github/stars/open-telemetry/opentelemetry-js?style=social&color=white)](https://github.com/open-telemetry/opentelemetry-js/stargazers)  
+  CNCF vendor-neutral open-source instrumentation SDK for capturing and exporting distributed traces, metrics, and logs across microservices and cloud platforms.
 
-  CNCF open-source, vendor-agnostic feature flagging SDK specification and multi-language client libraries enabling dynamic runtime configuration without vendor lock-in.
+- **[MinIO Go SDK (`minio/minio-go`)](https://github.com/minio/minio-go)** [![GitHub Stars](https://img.shields.io/github/stars/minio/minio-go?style=social&color=white)](https://github.com/minio/minio-go/stargazers)  
+  Open-source S3-compatible object storage SDK for Go supporting multipart uploads, presigned URLs, and server-side encryption.
 
+- **[PocketBase JS SDK (`pocketbase/js-sdk`)](https://github.com/pocketbase/js-sdk)** [![GitHub Stars](https://img.shields.io/github/stars/pocketbase/js-sdk?style=social&color=white)](https://github.com/pocketbase/js-sdk/stargazers)  
+  Lightweight, zero-dependency open-source client SDK for PocketBase supporting real-time SSE record subscriptions, OAuth2 flows, and file uploads.
 
+- **[ConnectRPC (`connectrpc/connect-es`)](https://github.com/connectrpc/connect-es)** [![GitHub Stars](https://img.shields.io/github/stars/connectrpc/connect-es?style=social&color=white)](https://github.com/connectrpc/connect-es/stargazers)  
+  Modern, browser- and gRPC-compatible open-source RPC framework generating clean, idiomatic TypeScript SDKs directly from Protocol Buffers.
 
-- **[AWS SDK for Go v2 / Rust (Open Source)](https://github.com)**  
+- **[PostHog JS (`PostHog/posthog-js`)](https://github.com/PostHog/posthog-js)** [![GitHub Stars](https://img.shields.io/github/stars/PostHog/posthog-js?style=social&color=white)](https://github.com/PostHog/posthog-js/stargazers)  
+  Open-source product analytics, feature flag evaluation, A/B testing, and session recording SDK for self-hosted and cloud product engineering stacks.
 
-  High-performance, modular open-source cloud SDKs engineered with minimal memory allocations, pluggable HTTP transports, and full compatibility with LocalStack and MinIO.
+- **[Appwrite Web SDK (`appwrite/sdk-for-web`)](https://github.com/appwrite/sdk-for-web)** [![GitHub Stars](https://img.shields.io/github/stars/appwrite/sdk-for-web?style=social&color=white)](https://github.com/appwrite/sdk-for-web/stargazers)  
+  Open-source client SDK for interacting with self-hosted and cloud Appwrite backends across web applications.
 
+- **[OpenFeature JS SDK (`open-feature/js-sdk`)](https://github.com/open-feature/js-sdk)** [![GitHub Stars](https://img.shields.io/github/stars/open-feature/js-sdk?style=social&color=white)](https://github.com/open-feature/js-sdk/stargazers)  
+  CNCF open-source, vendor-agnostic feature flagging SDK specification and client library enabling dynamic runtime configuration without vendor lock-in.
 
+## ⭐ Star History
 
-- **[MinIO Client SDKs (`minio/minio-go` & `minio-py`)](https://github.com)**  
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Developer-SDKS&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Developer-SDKS&type=date&legend=top-left)
 
-  Open-source S3-compatible object storage SDKs for Go, Python, Java, JavaScript, and .NET supporting multipart uploads, presigned URLs, and server-side encryption.
+## 💖 Support
 
+Thank you for exploring **Awesome Developer SDKs**! 🙏  
+If you find this curated list helpful, please consider:
+- ⭐ **Starring** the repository
+- 🍴 **Forking** and contributing new SDKs via Pull Request
+- 📢 **Sharing** it with your developer network
 
-
-- **[Prisma Client / Drizzle ORM (Database Query SDKs)](https://github.com)**  
-
-  Type-safe open-source TypeScript database SDKs and query builders offering zero-overhead SQL generation, relational queries, and schema migrations.
-
-
-
-- **[LangChain & LlamaIndex SDKs](https://github.com)**  
-
-  Extensible open-source AI orchestration SDKs in Python and TypeScript providing standardized interfaces for vector stores, tool calling, embeddings, and retrieval pipelines.
-
-
-
-### Additional Strong Open-Source Options
-
-
-
-- **[ky](https://github.com)** — Tiny, elegant open-source HTTP client based on the browser/Node Fetch API featuring automatic retries, timeouts, and JSON hooks—frequently used as the core transport for custom JS SDKs.
-
-- **[Octokit (`octokit/octokit.js`)](https://github.com)** — Official open-source GitHub REST and GraphQL SDK suite for building GitHub Apps, Actions, and automation bots.
+☕ **Buy me a coffee / Sponsor:** [GitHub Sponsors — @ishandutta2007](https://github.com/sponsors/ishandutta2007)
